@@ -1,6 +1,6 @@
 # *Eumerus* Tür Grupları ve COI Filogenisi
 
-**Proje yürütücüsü:** Irmak Şevval Topçu  
+**Proje yürütücüsü:** Irmak Şevval Topcu  
 **Yardımcı:** Alperen Göçmen
 
 > **Araştırma odağı:** *Eumerus* cinsinde morfoloji temelli tür gruplarının mitokondriyal COI ağacındaki karşılığını, erişim numarası ve örnekleme denetimleriyle birlikte değerlendirmek.
