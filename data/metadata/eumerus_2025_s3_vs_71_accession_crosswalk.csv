@@ -1,0 +1,72 @@
+﻿our_accession,our_NCBI_taxon_label,S3_exact_accession_match,S3_same_epithet_match,S3_accessions_for_same_epithet,comparison_category
+PV800270.1,Eumerus aff. paulae,no,no,,Provisional label; no accession or named-taxon match in S3
+PV800266.1,Eumerus alpinus,no,yes,PQ252821,"Same species epithet occurs, but S3 uses different accession(s)"
+PV417140.1,Eumerus alxaensis,no,no,,Named taxon epithet not found in S3
+PV800268.1,Eumerus amoenus,no,yes,PQ252819; PQ252820,"Same species epithet occurs, but S3 uses different accession(s)"
+PQ252837.1,Eumerus argyropus,yes,yes,PQ252823; PQ252836; PQ252837,Exact GenBank accession occurs in S3
+MG559906.1,Eumerus armatus,no,yes,KY865456,"Same species epithet occurs, but S3 uses different accession(s)"
+PV800271.1,Eumerus astropilops,no,no,,Named taxon epithet not found in S3
+KT221015.1,Eumerus aurofinis,no,yes,KT221012,"Same species epithet occurs, but S3 uses different accession(s)"
+MK059990.1,Eumerus banaticus,yes,yes,MK059990,Exact GenBank accession occurs in S3
+OR731036.1,Eumerus barbarus,no,yes,OR731000,"Same species epithet occurs, but S3 uses different accession(s)"
+MG559947.1,Eumerus basalis,no,yes,KY865448,"Same species epithet occurs, but S3 uses different accession(s)"
+MK060002.1,Eumerus bicornis,yes,yes,MK060002,Exact GenBank accession occurs in S3
+MK060003.1,Eumerus bifurcatus,yes,yes,MK060003,Exact GenBank accession occurs in S3
+OQ706113.1,Eumerus braunsi,no,no,,Named taxon epithet not found in S3
+MG559951.1,Eumerus clavatus,yes,yes,MG559951,Exact GenBank accession occurs in S3
+MK060004.1,Eumerus consimilis,yes,yes,MK060004,Exact GenBank accession occurs in S3
+KY865483.1,Eumerus crassus,no,yes,KY865452,"Same species epithet occurs, but S3 uses different accession(s)"
+OQ706114.1,Eumerus cribratus,no,no,,Named taxon epithet not found in S3
+OR076092.1,Eumerus emarginatus,no,yes,OM737956,"Same species epithet occurs, but S3 uses different accession(s)"
+MH550072.1,Eumerus erythrocerus,yes,yes,MH550072,Exact GenBank accession occurs in S3
+PV433558.1,Eumerus feae,no,yes,KT624230,"Same species epithet occurs, but S3 uses different accession(s)"
+PX525829.1,Eumerus figurans,no,no,,Named taxon epithet not found in S3
+PQ380981.1,Eumerus flavitarsis,no,yes,LT882603,"Same species epithet occurs, but S3 uses different accession(s)"
+OQ622627.1,Eumerus funeralis,no,yes,HQ581894,"Same species epithet occurs, but S3 uses different accession(s)"
+MN401271.1,Eumerus grandis,no,yes,MZ644023,"Same species epithet occurs, but S3 uses different accession(s)"
+PV800267.1,Eumerus hungaricus,no,no,,Named taxon epithet not found in S3
+KY865490.1,Eumerus karyates,no,yes,KY865458,"Same species epithet occurs, but S3 uses different accession(s)"
+PV828389.1,Eumerus latitarsis,no,no,,Named taxon epithet not found in S3
+MN717174.1,Eumerus lyneborgi,yes,yes,MN717174,Exact GenBank accession occurs in S3
+JN991988.1,Eumerus macquarti,no,yes,JN99198,"Same species epithet occurs, but S3 uses different accession(s)"
+KY865467.1,Eumerus minotaurus,no,yes,KY865451,"Same species epithet occurs, but S3 uses different accession(s)"
+MK060005.1,Eumerus montanum,yes,yes,MK060005,Exact GenBank accession occurs in S3
+PQ252830.1,Eumerus nudus,yes,yes,OM791823; PQ252824; PQ252830,Exact GenBank accession occurs in S3
+PV800293.1,Eumerus obliquus,no,yes,PQ252829,"Same species epithet occurs, but S3 uses different accession(s)"
+PQ252827.1,Eumerus ornatus,yes,yes,PQ252826; PQ252827,Exact GenBank accession occurs in S3
+PV417094.1,Eumerus ovatus,no,yes,MG604933,"Same species epithet occurs, but S3 uses different accession(s)"
+KY272851.1,Eumerus pannonicus,no,yes,KY272852,"Same species epithet occurs, but S3 uses different accession(s)"
+PV434041.1,Eumerus paulae,no,no,,Named taxon epithet not found in S3
+KY865482.1,Eumerus phaeacus,no,yes,KY865446,"Same species epithet occurs, but S3 uses different accession(s)"
+PV800295.1,Eumerus pulchellus,no,yes,PQ252828,"Same species epithet occurs, but S3 uses different accession(s)"
+JN991989.1,Eumerus punctifrons,yes,yes,JN991989,Exact GenBank accession occurs in S3
+PV828393.1,Eumerus purpureus,no,no,,Named taxon epithet not found in S3
+PQ252825.1,Eumerus pusillus,yes,yes,PQ252825,Exact GenBank accession occurs in S3
+PQ570416.1,Eumerus rubidus,no,no,,Named taxon epithet not found in S3
+PX525831.1,Eumerus rufoscutellatus,no,no,,Named taxon epithet not found in S3
+KY865455.1,Eumerus sinuatus,yes,yes,KY865455,Exact GenBank accession occurs in S3
+OR685689.1,Eumerus sogdianus,no,yes,PQ252833,"Same species epithet occurs, but S3 uses different accession(s)"
+PZ220322.1,Eumerus sp.,no,no,,Provisional label; no accession or named-taxon match in S3
+KY865465.1,Eumerus sp. 1 AC-2017,no,no,,Provisional label; no accession or named-taxon match in S3
+KT624225.1,Eumerus sp. 1 KJ-2015,no,no,,Provisional label; no accession or named-taxon match in S3
+PV800269.1,Eumerus sp. 1 MD-2024a,no,no,,Provisional label; no accession or named-taxon match in S3
+PX525830.1,Eumerus sp. 1 MJ-2025a,no,no,,Provisional label; no accession or named-taxon match in S3
+OM791822.1,Eumerus sp. 1 PAA-2022a,no,no,,Provisional label; no accession or named-taxon match in S3
+KT624232.1,Eumerus sp. 2 KJ-2015,no,no,,Provisional label; no accession or named-taxon match in S3
+PQ570414.1,Eumerus sp. 2 MD-2024a,no,no,,Provisional label; no accession or named-taxon match in S3
+PX525832.1,Eumerus sp. 2 MJ-2025a,no,no,,Provisional label; no accession or named-taxon match in S3
+KT624233.1,Eumerus sp. 3 KJ-2015,no,no,,Provisional label; no accession or named-taxon match in S3
+PQ570418.1,Eumerus sp. 3 MD-2024a,no,no,,Provisional label; no accession or named-taxon match in S3
+KT624229.1,Eumerus sp. 4 KJ-2015,no,no,,Provisional label; no accession or named-taxon match in S3
+JN269886.1,Eumerus sp. BOLD AAG4650,no,no,,Provisional label; no accession or named-taxon match in S3
+JN269883.1,Eumerus sp. BOLD AAG6997,no,no,,Provisional label; no accession or named-taxon match in S3
+KR260216.1,Eumerus sp. JSS22745,no,no,,Provisional label; no accession or named-taxon match in S3
+OM952142.1,Eumerus strigatus,no,yes,KX083379,"Same species epithet occurs, but S3 uses different accession(s)"
+OR731029.1,Eumerus sulcitibius,no,yes,OR731018,"Same species epithet occurs, but S3 uses different accession(s)"
+PQ570413.1,Eumerus tessellatus,no,no,,Named taxon epithet not found in S3
+KT221018.1,Eumerus torsicus,no,yes,KT221006,"Same species epithet occurs, but S3 uses different accession(s)"
+PQ570410.1,Eumerus triangularis,no,no,,Named taxon epithet not found in S3
+OQ831897.1,Eumerus tricolor,yes,yes,OQ831897,Exact GenBank accession occurs in S3
+MN621965.1,Eumerus turanicus,yes,yes,MN621965,Exact GenBank accession occurs in S3
+KX083363.1,Eumerus uncipes,yes,yes,KX083363,Exact GenBank accession occurs in S3
+PV433613.1,Eumerus vestitus,no,yes,MH178365,"Same species epithet occurs, but S3 uses different accession(s)"

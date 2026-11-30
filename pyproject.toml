@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eumerus-coi-reassessment"
+version = "0.1.0"
+description = "Provenance-aware validation for an Eumerus COI phylogenetic reassessment"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["biopython>=1.81"]
+
+[project.scripts]
+eumerus-coi = "eumerus_coi.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

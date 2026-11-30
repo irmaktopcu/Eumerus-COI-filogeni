@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Cite the underlying source study and relevant GenBank accessions. Add a versioned project citation after the analysis is frozen and assigned a DOI."
+title: "Eumerus COI Group Monophyly Reassessment"
+type: software
+license: MIT
+repository-code: ""

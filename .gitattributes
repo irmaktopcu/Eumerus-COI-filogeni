@@ -1,0 +1,7 @@
+*.fasta text eol=lf
+*.csv text eol=lf
+*.gb text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.docx binary
+*.mdsx binary

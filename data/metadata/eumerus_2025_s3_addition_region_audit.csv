@@ -1,0 +1,29 @@
+﻿accession,genbank_organism,identity_to_reference,reference_span_1based,sequence_length_bp,shared_window_called_bp,status,taxon
+OQ831872,Eumerus sp.,0.8691,1-644,658,550,added_selected,Eumerus ancylostylus
+MG604936,Eumerus azabense,0.8925,30-599,570,549,added_selected,Eumerus azabense
+OQ831874,Eumerus sp.,0.8927,1-632,646,550,added_selected,Eumerus bayardi
+OM791818,Eumerus sp. 1 PAA-2022a,0.9455,1-644,658,550,added_selected,Eumerus colladoi
+MZ644045,Eumerus sp. 1 NKT-2021a,0.8725,30-599,570,549,added_selected,Eumerus crispus
+AY533315,Eumerus etnensis,,195-1376,1182,401,excluded_window_coverage_or_quality,Eumerus etnensis
+PQ252832,Eumerus etnensis,0.9148,43-632,590,528,added_selected,Eumerus etnensis
+OR731011,Eumerus sp.,0.9382,31-632,602,550,added_selected,Eumerus gibbosus
+OQ831876,Eumerus sp.,0.8891,15-644,630,550,added_selected,Eumerus grallator
+OQ831881,Eumerus sp.,0.8727,1-644,658,550,added_selected,Eumerus hispanicus
+OM737971,Eumerus incisus,0.9217,30-599,570,549,added_selected,Eumerus incisus
+OQ661881,Eumerus sp. 1 NKT-2023a,0.9121,30-599,570,546,added_selected,Eumerus larvatus
+OM737967,Eumerus niehuisi,0.9308,30-599,570,549,added_selected,Eumerus niehuisi
+MZ644037,Eumerus sp. 2 NKT-2021a,0.8956,30-599,570,546,added_selected,Eumerus nigrorufus
+MG604934,Eumerus niveitibia,0.8944,30-599,570,549,added_selected,Eumerus niveitibia
+OQ831885,Eumerus sp.,0.8909,6-644,639,550,added_selected,Eumerus petrarum
+,,,,,,no_public_accession_in_2025_S3,Eumerus platycodon
+OQ831893,Eumerus sp.,0.8873,32-644,614,550,added_selected,Eumerus sabulonum
+OR731019,Eumerus sp.,0.9564,31-632,602,528,added_selected,Eumerus sardus
+OR731037,Eumerus sp.,,31-613,583,399,excluded_window_coverage_or_quality,Eumerus schmideggeri
+,,,,,,no_accession_meeting_shared_window_criteria,Eumerus schmideggeri
+,,,,,,no_public_accession_in_2025_S3,Eumerus simplex
+PQ252835,Eumerus sp.,,43-552,510,501,excluded_window_coverage_or_quality,Eumerus subornatus
+PQ252834,Eumerus sp.,0.9055,43-643,602,550,added_selected,Eumerus subornatus
+OQ831896,Eumerus sp.,0.8909,28-644,617,550,added_selected,Eumerus tarsalis
+MZ644032,Eumerus tenuitarsis,0.8887,30-598,570,548,added_selected,Eumerus tenuitarsis
+PQ252822,Eumerus sp.,0.9273,43-644,602,550,added_selected,Eumerus truncatus
+PQ252831,Eumerus sp.,0.9273,46-644,599,550,eligible_alternative_not_selected,Eumerus truncatus

@@ -1,0 +1,1596 @@
+LOCUS       AY533315                1182 bp    DNA     linear   INV 26-JUL-2016
+DEFINITION  Eumerus etnensis cytochrome c oxidase subunit I (COI) gene, partial
+            cds; mitochondrial.
+ACCESSION   AY533315
+VERSION     AY533315.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus etnensis
+  ORGANISM  Eumerus etnensis
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 1182)
+  AUTHORS   Stahls,G., Stuke,J.-H., Vujic,A., Doczkal,D. and Muona,J.
+  TITLE     Phylogenetic relationships of the genus Cheilosia and the tribe
+            Rhingiini (Diptera, Syrphidae) based on morphological and molecular
+            characters
+  JOURNAL   Cladistics 20 (2), 105-122 (2004)
+REFERENCE   2  (bases 1 to 1182)
+  AUTHORS   Stahls,G., Stuke,J.-H., Vujic,A., Doczkal,D. and Muona,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-JAN-2004) Dept. of Entomology, Finnish Museum of
+            Natural History, PO Box 17, Helsinki FIN-00014, Finland
+FEATURES             Location/Qualifiers
+     source          1..1182
+                     /organism="Eumerus etnensis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="G337; Gunilla Stahls, DNA Voucher
+                     Specimen Collection, Finnish Museum of Natural History"
+                     /db_xref="taxon:273390"
+                     /geo_loc_name="Spain"
+     gene            <1..>1182
+                     /gene="COI"
+     CDS             <1..>1182
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="AAT52233.1"
+                     /translation="MLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYP
+                     PLSSNIAHMGASVDLAIFSLHLAGISSILGAVNFITTVINMRSXGITYDRMPLFGWSEV
+                     IXAYYLLMSLPVLAGAITTLPTDRNLXTSFFDPAGGGDPILYQHLFWFFGXPEVYILIL
+                     PGFGMISHVISQECGKKETFGSLGMIYAMLAIGLLGFIVWAHHMFTVGMDVDTRAYFTS
+                     ATMIIAIPTGIKIFSWLATLHGTQLTYSPSILWALGFVFLFTVGGLTGVVLANSSIDII
+                     LHDTYYVVAHFHYVLSMGAVFAIMAGFIHWYPLFTGFMLNNKWLKTQFTIMFIGVNMTF
+                     FPQHFLGLSGMPRRYSDXPDAYTSWNIISSIGSSISLIGILFFMIIIWKSMIKQ"
+ORIGIN
+        1 atattaggag caccagatat agcttttcca cgaataaata atataagttt ttgattatta
+       61 cctccatcat taacattatt attaataagt agtatagtag aaaatggagc tggaacagga
+      121 tgaactgttt atcctcctct ttcttctaat attgcacata taggagcctc agtagatcta
+      181 gcaattttct ctttacattt agctggtatt tcatctattt taggggctgt aaattttatt
+      241 actacagtaa ttaatatacg ttcancagga attacatatg atcggatacc tttatttgga
+      301 tgatccgaag taattncggc ttattacctt ttaatatcat taccagtttt agcaggagcc
+      361 attacnacct taccaactga tcgaaattta antacctcat tttttgatcc tgcaggaggt
+      421 ggtgatccta ttttatatca acatttattt tgattttttg gacanccaga agtttacatt
+      481 ttaattcttc ctggatttgg aataatttct catgttatta gtcaagaatg tggaaaaaag
+      541 gaaacttttg gttctttagg aataatttat gctatattag caattggatt attaggattt
+      601 attgtatgag ctcatcatat atttactgtt ggaatagatg ttgatacacg agcttatttt
+      661 acatcagcta ctataattat tgcaattcca actggaatta aaattttcag ttgactagct
+      721 actttacatg gaacacaatt aacttattct ccctcaattt tatgagcttt aggatttgtc
+      781 tttttattta cagtnggngg attaactgga gtagtactag ctaattcttc aattgatatt
+      841 attcttcatg atacatatta tgttgttgct cacttccatt atgtattatc tataggagca
+      901 gtatttgcaa ttatagcagg atttattcat tgataccctt tatttacagg attcatatta
+      961 aataataaat gattaaaaac tcaatttact attatattta ttggagtaaa tataacattc
+     1021 tttcctcaac atttcttagg attatctggt atacctcgac gatactctga ttntcctgat
+     1081 gcatatactt catgaaatat tatttcaaga attggttcct ctatttcctt aattggaatt
+     1141 ctatttttta taattattat ttgaaaaaga ataattaaac aa
+//
+LOCUS       MG604934                 570 bp    DNA     linear   INV 04-JUL-2018
+DEFINITION  Eumerus niveitibia culture FSUNS:E0613 cytochrome c oxidase subunit
+            I (COI) gene, partial cds; mitochondrial.
+ACCESSION   MG604934
+VERSION     MG604934.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus niveitibia
+  ORGANISM  Eumerus niveitibia
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Ricarte,A., Nencioni,A., Kocis Tubic,N., Grkovic,A., Vujic,A. and
+            Marcos-Garcia,M.A.
+  TITLE     The hoverflies of an oak dehesa from Spain, with a new species and
+            other insights into the taxonomy of the Eumerus tricolor group
+            (Diptera: Syrphidae)
+  JOURNAL   Annal Zool 68 (2), 259-280 (2018)
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N. and Chroni,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-DEC-2017) Department of Biology and Ecology, Faculty
+            of Sciences, Trg Dositeja Obradovica 2, Novi Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus niveitibia"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /culture_collection="FSUNS:E0613"
+                     /db_xref="taxon:1678117"
+                     /sex="male"
+                     /geo_loc_name="Greece"
+                     /note="authority: Eumerus niveitibia Becker, 1921"
+     gene            <1..>570
+                     /gene="COI"
+     CDS             <1..>570
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="AWX68198.1"
+                     /translation="TSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAA
+                     NIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acttccttaa gaattttaat tcgaattgaa ttaggtcatc caggatcttt tattggagat
+       61 gatcaaattt ataatgttat tgttacagct catgcttttg taataatttt ttttatagta
+      121 atacctatga taattggagg atttgggaat tgattagttc cattaatact aggagctcct
+      181 gatatagcat ttcctcgaat aaataatata agtttttgat tacttcctcc ttcattaaca
+      241 ttattattaa taagtagaat agttgaaaat ggagctggaa caggatgaac agtatatcct
+      301 cctcttgcag caaatattgc tcatagagga gcatctgtcg atttagctat tttttcttta
+      361 catttagctg gaatttcctc aattttagga gcagtaaatt ttattacaac agtaattaat
+      421 atacgatcaa ctggaattac ttatgatcga ataccactat ttgtttgatc agttgtaatt
+      481 acagctcttc ttcttttact ttcattacca gttttagctg gagctattac tatattacta
+      541 acagatcgaa atttaaatac ttcatttttt
+//
+LOCUS       MG604936                 570 bp    DNA     linear   INV 04-JUL-2018
+DEFINITION  Eumerus azabense voucher CEUA00106286 cytochrome c oxidase subunit I
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   MG604936
+VERSION     MG604936.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus azabense
+  ORGANISM  Eumerus azabense
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Ricarte,A., Nencioni,A., Kocis Tubic,N., Grkovic,A., Vujic,A. and
+            Marcos-Garcia,M.A.
+  TITLE     The hoverflies of an oak dehesa from Spain, with a new species and
+            other insights into the taxonomy of the Eumerus tricolor group
+            (Diptera: Syrphidae)
+  JOURNAL   Annal Zool 68 (2), 259-280 (2018)
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N. and Chroni,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-DEC-2017) Department of Biology and Ecology, Faculty
+            of Sciences, Trg Dositeja Obradovica 2, Novi Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus azabense"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA00106286"
+                     /db_xref="taxon:2250500"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /note="authority: Eumerus azabense Ricarte & Marcos-Garcia,
+                     2017"
+     gene            <1..>570
+                     /gene="COI"
+     CDS             <1..>570
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="AWX68200.1"
+                     /translation="TSLSILIRVELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAA
+                     NIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acttctctaa gaattttaat tcgagttgaa ttaggtcatc caggatcttt tattggagat
+       61 gatcaaattt ataatgttat tgttacagct catgcttttg taataatttt ttttatagta
+      121 atacctataa taattggtgg atttggaaat tgattagttc cattaatatt aggggctcct
+      181 gatatagcat ttcctcgaat aaataatata agtttttgat tacttcctcc ttcattaaca
+      241 ttattattaa taagtagaat agttgaaaat ggagctggaa caggatgaac agtatacccc
+      301 cctcttgcag caaatattgc acatagagga gcatctgttg atttagctat tttctcttta
+      361 catttagctg gaatttcttc aattttagga gcagtaaatt ttattacaac agtaattaat
+      421 atacgatcaa ctggaatcac ttatgatcga ataccactat ttgtttgatc agttgtaatt
+      481 acagctcttc ttcttttact ttcattacca gttttagctg gagctattac tatattatta
+      541 acagatcgaa acctaaacac ctcatttttt
+//
+LOCUS       MZ644032                 570 bp    DNA     linear   INV 01-DEC-2021
+DEFINITION  Eumerus tenuitarsis isolate EU487 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MZ644032
+VERSION     MZ644032.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus tenuitarsis
+  ORGANISM  Eumerus tenuitarsis
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Grkovic,A., Van Steenis,J., Milicic,M., Kocis Tubic,N., Djan,M.,
+            Radenkovic,S. and Vujic,A.
+  TITLE     Taxonomic revision of highly threatened Eumerus tricolor species
+            group (Diptera: Syrphidae) in Southeast Europe with insights into
+            conservation of the genus
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-JUL-2021) Department of Biology and Ecology, Faculty
+            of Sciences University of Novi Sad, Trg Dositeja Obradovica 3, Novi
+            Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus tenuitarsis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="EU487"
+                     /specimen_voucher="FSUNS:08002"
+                     /db_xref="taxon:2862941"
+                     /geo_loc_name="Turkey"
+     gene            <1..>570
+                     /gene="COX1"
+     CDS             <1..>570
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QYA71835.1"
+                     /translation="TSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAA
+                     NIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGISYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acatctttaa gaattttaat tcgaattgaa ttaggtcatc ctggatcctt tattggagat
+       61 gatcaaattt ataatgttat tgttacagct catgcttttg taataatttt ttttatagta
+      121 atacctataa taattggggg atttggaaac tgattagttc cattaatatt aggagctcct
+      181 gatatagcat tccctcgaat aaataatata agtttttgat tactccctcc ttcattaaca
+      241 ctattattaa taagaagaat agttgaaaat ggggctggaa caggatgaac agtataccct
+      301 cctctcgcag ctaatattgc tcatagagga gcatctgttg atttagctat tttttcttta
+      361 catttagccg gaatttcctc aattttaggt gcagtaaatt ttattacaac agtaattaat
+      421 atacgatcaa caggaatttc ttatgatcgt atacctttat ttgtttgatc agttgtaatt
+      481 actgctcttc ttcttttact ttcattacca gttttagccg gagctattac aatattatta
+      541 acagaccgaa atttaaatac ttcatttttc
+//
+LOCUS       MZ644037                 570 bp    DNA     linear   INV 01-DEC-2021
+DEFINITION  Eumerus sp. 2 NKT-2021a isolate TS332 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MZ644037
+VERSION     MZ644037.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp. 2 NKT-2021a
+  ORGANISM  Eumerus sp. 2 NKT-2021a
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Grkovic,A., Van Steenis,J., Milicic,M., Kocis Tubic,N., Djan,M.,
+            Radenkovic,S. and Vujic,A.
+  TITLE     Taxonomic revision of highly threatened Eumerus tricolor species
+            group (Diptera: Syrphidae) in Southeast Europe with insights into
+            conservation of the genus
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-JUL-2021) Department of Biology and Ecology, Faculty
+            of Sciences University of Novi Sad, Trg Dositeja Obradovica 3, Novi
+            Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus sp. 2 NKT-2021a"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TS332"
+                     /specimen_voucher="FSUNS:11482"
+                     /db_xref="taxon:2862940"
+                     /geo_loc_name="Montenegro"
+     gene            <1..>570
+                     /gene="COX1"
+     CDS             <1..>570
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QYA71840.1"
+                     /translation="TSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAA
+                     NIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acatcattaa gaattttaat tcgaattgaa ttaggtcatc caggatcatt tattggtgac
+       61 gatcaaattt ataatgttat tgttacagct catgctttcg taataatttt ctttatagta
+      121 atacctataa taatcggagg atttggaaat tgattagttc cattaatatt aggagctccc
+      181 gatatagcat ttcctcgaat aaataatata agtttttgac tacttcctcc ttcactaaca
+      241 ttattattaa taagcagaat agttgaaaat ggagctggaa caggatgaac agtataccct
+      301 cctcttgcag caaatattgc ccatagaggg gcatctgttg atttagctat tttttcttta
+      361 cacttagctg gaatttcatc aattttagga gcagtaaatt ttattacaac agtaattaat
+      421 atacgttcaa ctggaattac ttacgatcga atacctttat ttgtttgatc agttgtaatt
+      481 acagctcttc ttttattact ttcattacca gttttagctg gagctattac tatattatta
+      541 actgatcgaa atttaaatac ttcatttttt
+//
+LOCUS       MZ644045                 570 bp    DNA     linear   INV 01-DEC-2021
+DEFINITION  Eumerus sp. 1 NKT-2021a isolate TS871 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MZ644045
+VERSION     MZ644045.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp. 1 NKT-2021a
+  ORGANISM  Eumerus sp. 1 NKT-2021a
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Grkovic,A., Van Steenis,J., Milicic,M., Kocis Tubic,N., Djan,M.,
+            Radenkovic,S. and Vujic,A.
+  TITLE     Taxonomic revision of highly threatened Eumerus tricolor species
+            group (Diptera: Syrphidae) in Southeast Europe with insights into
+            conservation of the genus
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-JUL-2021) Department of Biology and Ecology, Faculty
+            of Sciences University of Novi Sad, Trg Dositeja Obradovica 3, Novi
+            Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus sp. 1 NKT-2021a"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TS871"
+                     /specimen_voucher="FSUNS:25651"
+                     /db_xref="taxon:2862939"
+                     /geo_loc_name="Serbia"
+     gene            <1..>570
+                     /gene="COX1"
+     CDS             <1..>570
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QYA71848.1"
+                     /translation="TSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPVMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAA
+                     NIAHSGASVDLAIFSLHLTGISSILGAVNFITTVINMRSTGISYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acctcattaa gaattttaat tcgaattgaa ttaggtcatc caggatcttt tattggagat
+       61 gaccaaattt ataatgttat tgttacagct catgcttttg taataatttt ttttatagta
+      121 atacctgtaa taattggagg atttggaaat tgattagtcc cattaatact aggagcccct
+      181 gatatagcat ttcctcgaat aaataatata agtttttgac ttcttcctcc ttcattaaca
+      241 ttattgttaa taagtagaat agttgaaaat ggggctggaa caggatgaac agtatatcct
+      301 cctcttgcag caaatattgc ccatagtgga gcatctgttg atttagctat tttttcttta
+      361 cacttaactg gaatttcatc aattttagga gcagtaaatt ttattacaac agtaattaat
+      421 atacgatcaa ccggaatttc ttatgatcgt ataccactat ttgtttgatc agttgtaatt
+      481 acagctcttc ttcttttact ttcattgcca gttttagctg gagctattac catattatta
+      541 actgatcgaa atttaaatac ttcatttttt
+//
+LOCUS       OM737967                 570 bp    DNA     linear   INV 23-FEB-2022
+DEFINITION  Eumerus niehuisi voucher FSUNS:16512 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   OM737967
+VERSION     OM737967.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus niehuisi
+  ORGANISM  Eumerus niehuisi
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Malidzan,S., Grkovic,A., Kocis Tubic,N., Radenkovic,S. and Vujic,A.
+  TITLE     A new species of Eumerus from Montenegro, belonging to newly
+            established torsicus species group (Diptera: Syrphidae)
+  JOURNAL   Zool Anz (2022) In press
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N. and Chroni,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-FEB-2022) Department of Biology and Ecology, Faculty
+            of Sciences University of Novi Sad, Trg Dositeja Obradovica 3, Novi
+            Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus niehuisi"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="FSUNS:16512"
+                     /db_xref="taxon:1678116"
+                     /sex="male"
+                     /geo_loc_name="France"
+     gene            <1..>570
+                     /gene="COX1"
+     CDS             <1..>570
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULE90211.1"
+                     /translation="TSLSILIRIELGHPGSFIEDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLST
+                     NIAHMGASIDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acatcattaa gaattcttat tcgaattgaa ctaggccatc ccggatcatt tattgaagat
+       61 gatcaaattt ataatgtaat tgtcacagca catgcttttg taataatttt ctttatagtt
+      121 atacctataa taattggagg atttggaaat tgattagttc cactaatatt aggagctcct
+      181 gatatagctt ttccacgaat aaataatata agtttttgat tattacctcc ttctttaaca
+      241 ttattattaa taagtagaat agtagaaaac ggagctggaa caggatgaac tgtttatcct
+      301 cctctttcta caaatatcgc tcatatagga gcttctattg acttagcaat tttctcctta
+      361 catttagctg gaatttcttc aattttagga gctgtaaatt ttatcactac agtaattaac
+      421 atacgatcta caggaatcac atatgatcga atacctttat ttgtatgatc tgtagttatt
+      481 acagcattat tacttttatt atcattacct gtattagcag gagctattac tatattatta
+      541 actgatcgaa atttaaatac ttcatttttt
+//
+LOCUS       OM737971                 570 bp    DNA     linear   INV 23-FEB-2022
+DEFINITION  Eumerus incisus voucher FSUNS:20762 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   OM737971
+VERSION     OM737971.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus incisus
+  ORGANISM  Eumerus incisus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Malidzan,S., Grkovic,A., Kocis Tubic,N., Radenkovic,S. and Vujic,A.
+  TITLE     A new species of Eumerus from Montenegro, belonging to newly
+            established torsicus species group (Diptera: Syrphidae)
+  JOURNAL   Zool Anz (2022) In press
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N. and Chroni,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-FEB-2022) Department of Biology and Ecology, Faculty
+            of Sciences University of Novi Sad, Trg Dositeja Obradovica 3, Novi
+            Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus incisus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="FSUNS:20762"
+                     /db_xref="taxon:2919057"
+                     /sex="male"
+                     /geo_loc_name="Montenegro"
+     gene            <1..>570
+                     /gene="COX1"
+     CDS             <1..>570
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULE90215.1"
+                     /translation="TSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLST
+                     NIAHMGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acatcattaa gaattcttat tcgaattgaa ttaggtcacc caggatcatt tattggagat
+       61 gaccaaattt ataatgtaat tgttactgcc catgcatttg taataatttt ctttatagta
+      121 atacctataa taattggagg atttggaaat tgattagttc cattaatatt aggagctcct
+      181 gatatagctt ttccacgaat aaataatata agtttttgat tattacctcc atcactaact
+      241 ttattgttaa taagtagaat agtagaaaat ggggcaggaa caggatgaac tgtttatcct
+      301 cctctttcaa caaatattgc acatataggt gcctctgttg atttagctat tttttcttta
+      361 catttagctg gtatttcatc tattttaggt gctgtaaatt ttattacaac agttattaat
+      421 atacgatcta caggaattac atatgatcga atacctttat ttgtttgatc tgtagtaatt
+      481 acagcattat tacttttatt atctttacct gtattagcag gagctattac tatattatta
+      541 actgatcgaa atttaaatac ttcttttttt
+//
+LOCUS       OM791818                 658 bp    DNA     linear   INV 31-MAR-2022
+DEFINITION  Eumerus sp. 1 PAA-2022a voucher CEUA_S01 cytochrome c oxidase
+            subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   OM791818
+VERSION     OM791818.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp. 1 PAA-2022a
+  ORGANISM  Eumerus sp. 1 PAA-2022a
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 658)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z. and Marcos-Garcia,M.A.
+  TITLE     An overlooked case for a century: taxonomy and systematics of a new
+            Iberian species of Eumerus Meigen, 1822 (Diptera, Syrphidae)
+  JOURNAL   Eur J Taxon (2022) In press
+REFERENCE   2  (bases 1 to 658)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-FEB-2022) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..658
+                     /organism="Eumerus sp. 1 PAA-2022a"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S01"
+                     /db_xref="taxon:2919739"
+                     /sex="male"
+                     /geo_loc_name="Spain: Alicante, Sierra de Aitana, Puerto de
+                     Tudons"
+                     /collection_date="06-Jun-2020"
+                     /collected_by="A. Ricarte"
+                     /identified_by="Z. Nedeljkovic"
+                     /note="PCR_primers=fwd_name: LCO1490, rev_name: HCO2198"
+     gene            <1..>658
+                     /gene="COX1"
+     CDS             <1..>658
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULP40102.1"
+                     /translation="TLYFLFGMWAGMVGTSLSILIRIELGHPGSFIGDDQIYNVIVTAH
+                     AFVMIFFMVMPMMIGGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVEN
+                     GAGTGWTVYPPLSTNIAHMGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYD
+                     RMPLFVWSVVITALLLLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 tacattatat tttctatttg gtatatgagc tggaatagta ggaacatcat taagaattct
+       61 tattcgaatt gaattaggtc atcctggatc atttattgga gatgatcaaa tttataatgt
+      121 aattgttact gcacatgctt ttgtaataat tttttttata gttataccta taataattgg
+      181 aggatttgga aattgattag ttccattaat attaggagcc cctgatatag cttttccacg
+      241 aataaataat ataagttttt gattattacc tccttcatta acattattat taataagtag
+      301 tatagtagaa aatggagctg gaacaggatg aactgtttat cctcctttat ctacaaatat
+      361 tgctcatata ggagcttctg ttgatttagc aattttttct ttacatttag ctggaatttc
+      421 atcaatttta ggagctgtaa attttattac tacagtaatt aatatacgat ctactggaat
+      481 tacttacgat cgaatacctt tatttgtttg atccgtagta attactgcat tattactttt
+      541 attatcatta cctgtattag ctggagctat tactatatta ttaactgatc gaaatttaaa
+      601 tacttccttt ttcgatcccg caggaggagg agatccaatt ttataccaac acttattt
+//
+LOCUS       OQ661881                 570 bp    DNA     linear   INV 20-MAY-2024
+DEFINITION  Eumerus sp. 1 NKT-2023a isolate ISL8 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   OQ661881
+VERSION     OQ661881.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp. 1 NKT-2023a
+  ORGANISM  Eumerus sp. 1 NKT-2023a
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 570)
+  AUTHORS   Aracil,A., Grkovic,A., Perez-Banon,C., Kocis Tubic,N., Juan,A.,
+            Radenkovic,S., Vujic,A. and Rojo,S.
+  TITLE     A new species of phytophagous flower fly (Diptera, Syrphidae),
+            feeding on holoparasitic broomrape plants (Orobanchaceae) for the
+            first time in Europe
+  JOURNAL   Arthropod Plant Interact (2023) In press
+REFERENCE   2  (bases 1 to 570)
+  AUTHORS   Kocis Tubic,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAR-2023) Department of Biology and Ecology, Faculty
+            of Sciences University of Novi Sad, Trg Dositeja Obradovica 3, Novi
+            Sad 21000, Serbia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..570
+                     /organism="Eumerus sp. 1 NKT-2023a"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="ISL8"
+                     /specimen_voucher="CEUA MSI"
+                     /db_xref="taxon:3035805"
+                     /geo_loc_name="Spain"
+     gene            <1..>570
+                     /gene="COX1"
+     CDS             <1..>570
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WES70792.1"
+                     /translation="TSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLIPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAA
+                     NIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGISYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFF"
+ORIGIN
+        1 acatcattaa gaattttaat tcgaattgaa ttaggtcatc caggatcttt tattggagat
+       61 gatcaaattt ataatgttat tgttacagct catgcttttg taataatttt ctttatagtt
+      121 atacctataa taattggagg ttttggaaat tgattaattc cattaatatt aggagctcct
+      181 gatatagcat ttcctcgaat aaataatata agtttttgac ttcttccacc ttcattaaca
+      241 ttattattaa taagtagtat agttgaaaat ggagccggaa ctggatgaac agtatatcca
+      301 cctctcgcag caaatattgc tcatagagga gcatctgttg atttagctat tttttcttta
+      361 catttagcag gaatttcttc aattttagga gctgtaaatt ttattacaac agtaattaat
+      421 atacgatcaa ctggaatttc atatgatcga atacctttat ttgtgtgatc agttgtaatt
+      481 acagctcttc ttttattact ttcattacca gttttagctg gtgctattac tatattatta
+      541 actgatcgaa atttaaatac ttcatttttt
+//
+LOCUS       OQ831872                 658 bp    DNA     linear   INV 05-JUL-2023
+DEFINITION  Eumerus sp. voucher CEUA_S80 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OQ831872
+VERSION     OQ831872.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 658)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van
+            Eck,A.P.W., Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Are Appearances Deceiving? Morpho-Genetic Complexity of the Eumerus
+            tricolor Group (Diptera: Syrphidae) in Europe, with a Focus on the
+            Iberian Peninsula
+  JOURNAL   Insects 14 (6), 541 (2023)
+   PUBMED   37367358
+REFERENCE   2  (bases 1 to 658)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van Eck,A.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-APR-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..658
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S80"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="2020"
+     gene            <1..>658
+                     /gene="COX1"
+     CDS             <1..>658
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WGF20378.1"
+                     /translation="TLYFLFGLWAGMVGTSLSILIRIELGHPGSFIGDDQIYNVIVTAH
+                     AFVMIFFMVMPMMIGGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVEN
+                     GAGTGWTVYPPLAANIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGISYD
+                     RMPLFVWSVVITALLLLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 aacattatat tttttatttg gtttatgggc tggaatagta ggaacctcac taagaatttt
+       61 aattcgaatt gaattaggtc atccaggatc ttttattgga gatgatcaaa tttataatgt
+      121 tattgttaca gctcatgctt ttgtaataat tttttttata gtaataccta taataattgg
+      181 gggatttgga aattgattag tcccgttaat actaggagcc cctgatatag catttcctcg
+      241 aataaataat ataagttttt gacttcttcc tccttcatta acactattgt taataagcag
+      301 aatagttgaa aatggggctg gaacaggatg aacagtatac ccccctcttg cagcaaatat
+      361 tgcccatagt ggagcatctg ttgatttagc tattttttct ttacacttag ctggaatttc
+      421 atcaatttta ggggcagtaa atttcattac aacagtaatt aatatacgat caaccggaat
+      481 ttcttatgat cgtataccac tatttgtttg atcagttgta attacagctc ttcttctttt
+      541 actttcattg ccagttttag ctggagctat tactatatta ttaactgatc gaaatttaaa
+      601 tacttcattt tttgacccag caggaggagg agatcctatt ttatatcaac acttattt
+//
+LOCUS       OQ831874                 646 bp    DNA     linear   INV 05-JUL-2023
+DEFINITION  Eumerus sp. voucher CEUA_S231 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OQ831874
+VERSION     OQ831874.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 646)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van
+            Eck,A.P.W., Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Are Appearances Deceiving? Morpho-Genetic Complexity of the Eumerus
+            tricolor Group (Diptera: Syrphidae) in Europe, with a Focus on the
+            Iberian Peninsula
+  JOURNAL   Insects 14 (6), 541 (2023)
+   PUBMED   37367358
+REFERENCE   2  (bases 1 to 646)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van Eck,A.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-APR-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..646
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S231"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="2014"
+     gene            <1..>646
+                     /gene="COX1"
+     CDS             <1..>646
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WGF20380.1"
+                     /translation="TLYFLFGMWAGMVGTSLSILIRVELGHPGSFIGDDQIYNVIVTAH
+                     AFVMIFFMVMPMMIGGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVEN
+                     GAGTGWTVYPPLAANIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYD
+                     RMPLFVWSVVITALLLLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILY"
+ORIGIN
+        1 aacattatat ttcttatttg gtatatgagc tggaatagta ggaacctctt taagaatttt
+       61 aatccgagtt gaattaggtc atccaggatc ttttattgga gatgaccaaa tttataatgt
+      121 tattgttaca gctcatgctt ttgtaataat tttttttata gtaataccta taataattgg
+      181 tggatttgga aattgattag ttccattaat attaggagct cctgatatag catttcctcg
+      241 aataaataat ataagttttt gattacttcc tccttcatta acattattat taataagtag
+      301 aatagttgaa aatggagctg gaacaggatg aacagtatat ccccctcttg cagcaaatat
+      361 tgcacataga ggagcatctg ttgatttagc cattttctct ttacatttag ctggaatttc
+      421 ttcaatttta ggagcagtaa attttattac aacagtaatt aatatacgat caactggaat
+      481 tacttacgac cgaataccac tatttgtttg atcagttgta attacagctc ttcttctttt
+      541 actttcatta ccagttttag ctggagctat tactatatta ttaacagatc gaaatctaaa
+      601 tacctcattt tttgatccag caggaggagg agatcctatt ttatat
+//
+LOCUS       OQ831876                 630 bp    DNA     linear   INV 05-JUL-2023
+DEFINITION  Eumerus sp. voucher CEUA_S70 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OQ831876
+VERSION     OQ831876.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 630)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van
+            Eck,A.P.W., Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Are Appearances Deceiving? Morpho-Genetic Complexity of the Eumerus
+            tricolor Group (Diptera: Syrphidae) in Europe, with a Focus on the
+            Iberian Peninsula
+  JOURNAL   Insects 14 (6), 541 (2023)
+   PUBMED   37367358
+REFERENCE   2  (bases 1 to 630)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van Eck,A.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-APR-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..630
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S70"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="2020"
+     gene            <1..>630
+                     /gene="COX1"
+     CDS             <1..>630
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WGF20382.1"
+                     /translation="AGMVGTSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMV
+                     MPMMIGGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVY
+                     PPLAANIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGISYDRMPLFVWSV
+                     VITALLLLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 gctggaatag ttggaacatc tttaagaatt ttaattcgaa ttgaattagg tcatcctggg
+       61 tcctttattg gagatgatca aatttataat gttattgtta cagctcatgc ttttgtaata
+      121 atttttttta tagtaatacc tataataatt ggagggtttg gaaactgatt agttccatta
+      181 atattaggag ctcctgatat agcattccct cgaataaata atataagttt ttgattactt
+      241 cctccttcat taactctatt attaataaga agaatagttg aaaatggagc tggaacagga
+      301 tgaacagtat atcctcctct cgcagctaat attgctcata gaggagcatc tgttgattta
+      361 gctatttttt ctcttcattt agccggaatt tcttcaattt taggtgcagt aaattttatt
+      421 acaacagtaa ttaatatacg atcaacagga atttcttatg atcgaatacc tttatttgtt
+      481 tgatcagttg taattactgc tcttcttctt ttactttcat taccagtttt agctggagct
+      541 attacaatat tattaacaga ccgaaattta aatacttcat tttttgatcc ggcaggggga
+      601 ggagatccta ttttatacca acacttattt
+//
+LOCUS       OQ831881                 658 bp    DNA     linear   INV 05-JUL-2023
+DEFINITION  Eumerus sp. voucher CEUA_S66 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OQ831881
+VERSION     OQ831881.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 658)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van
+            Eck,A.P.W., Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Are Appearances Deceiving? Morpho-Genetic Complexity of the Eumerus
+            tricolor Group (Diptera: Syrphidae) in Europe, with a Focus on the
+            Iberian Peninsula
+  JOURNAL   Insects 14 (6), 541 (2023)
+   PUBMED   37367358
+REFERENCE   2  (bases 1 to 658)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van Eck,A.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-APR-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..658
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S66"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="2020"
+     gene            <1..>658
+                     /gene="COX1"
+     CDS             <1..>658
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WGF20387.1"
+                     /translation="TLYFLFGLWAGMVGTSLSILIRIELGHPGSFIGDDQIYNVIVTAH
+                     AFVMIFFMVMPMMIGGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVEN
+                     GAGTGWTVYPPLAANIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGISYD
+                     RMPLFVWSVVITALLLLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 aacattatat tttttatttg gtttatgggc tggaatagta ggaacctcac taagaatttt
+       61 aattcgaatt gaattaggtc atccaggatc ttttattgga gatgatcaaa tttataatgt
+      121 tattgttaca gctcatgctt ttgtaataat tttttttata gtaataccta taataattgg
+      181 gggatttgga aattgattag tcccgttaat actaggagcc cctgatatag catttcctcg
+      241 aataaataat ataagttttt gacttcttcc tccttcatta acactattat taataagcag
+      301 aatagttgaa aatggggctg gaacaggatg aacagtatat ccccctcttg cagcaaatat
+      361 tgcccatagt ggagcatctg ttgatttagc tattttttct ttacacttag ctggaatttc
+      421 atcaatttta ggggcagtaa atttcattac aacagtaatt aatatacgat caaccggaat
+      481 ttcttatgat cgtataccac tatttgtttg atcagttgta attacagctc ttcttctttt
+      541 actttcattg ccagttttag ccggagctat tactatatta ttaactgatc gaaatttaaa
+      601 tacttcattt tttgacccag cagggggagg agatcctatt ttatatcaac acttattt
+//
+LOCUS       OQ831885                 639 bp    DNA     linear   INV 05-JUL-2023
+DEFINITION  Eumerus sp. voucher CEUA_S85 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OQ831885
+VERSION     OQ831885.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 639)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van
+            Eck,A.P.W., Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Are Appearances Deceiving? Morpho-Genetic Complexity of the Eumerus
+            tricolor Group (Diptera: Syrphidae) in Europe, with a Focus on the
+            Iberian Peninsula
+  JOURNAL   Insects 14 (6), 541 (2023)
+   PUBMED   37367358
+REFERENCE   2  (bases 1 to 639)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van Eck,A.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-APR-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..639
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S85"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="2021"
+     gene            <1..>639
+                     /gene="COX1"
+     CDS             <1..>639
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WGF20391.1"
+                     /translation="GMWAGMVGMSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIF
+                     FMVMPMMIGGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGW
+                     TVYPPLAANIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFV
+                     WSVVITALLLLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 ggtatatgag ctggaatagt aggaatatca ttaagaattt taattcgaat tgaattaggt
+       61 catccaggat cttttattgg agatgatcaa atttataatg taattgttac agctcatgct
+      121 tttgtaataa ttttttttat agttatacct ataataattg gaggatttgg aaattgatta
+      181 gttccattaa tactaggagc tcctgatata gcatttcctc gaataaataa tataagtttc
+      241 tgacttcttc ctccttcatt aacattattg ttaataagta gaatagttga aaatggagct
+      301 ggaacaggat gaacagttta ccctcctctt gcagcaaata ttgctcatag aggagcatct
+      361 gttgatttgg ctattttttc tcttcattta gcaggaattt catcaatttt aggagctgta
+      421 aattttatta ctactgtaat taatatgcga tcaactggaa ttacatatga tcgtatacca
+      481 ttatttgttt gatcagttgt aattacagct cttcttcttt tactttcatt accagtttta
+      541 gctggagcta ttactatatt attaactgat cgaaatttaa atacttcatt ttttgatcca
+      601 gcaggaggag gagatcctat tttatatcaa catttattt
+//
+LOCUS       OQ831893                 614 bp    DNA     linear   INV 05-JUL-2023
+DEFINITION  Eumerus sp. voucher CEUA_S162 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OQ831893
+VERSION     OQ831893.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 614)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van
+            Eck,A.P.W., Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Are Appearances Deceiving? Morpho-Genetic Complexity of the Eumerus
+            tricolor Group (Diptera: Syrphidae) in Europe, with a Focus on the
+            Iberian Peninsula
+  JOURNAL   Insects 14 (6), 541 (2023)
+   PUBMED   37367358
+REFERENCE   2  (bases 1 to 614)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van Eck,A.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-APR-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..614
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S162"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="2021"
+     gene            <1..>614
+                     /gene="COX1"
+     CDS             <1..>614
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WGF20399.1"
+                     /translation="SLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIG
+                     GFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAAN
+                     IAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVMITALL
+                     LLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 tatcattaag aattttaatt cgaattgaat taggtcatcc aggatctttt attggagatg
+       61 atcaaattta taatgtaatt gttacagctc atgcttttgt aataattttt tttatagtta
+      121 tacctataat aattggagga tttggaaatt gattagttcc attaatacta ggagctcctg
+      181 atatagcatt tcctcgaata aataatataa gtttctgact tcttcctcct tcattaacat
+      241 tattgttaat aagtagaata gttgaaaatg gagctggaac aggatgaaca gtttaccctc
+      301 ctcttgcagc aaatattgct catagaggag catctgttga tttggctatt ttttctcttc
+      361 atttagcagg aatttcatca attttaggag ctgtaaattt tattactact gtaattaata
+      421 tgcgatcaac tggaattaca tatgatcgta taccattatt tgtttgatca gttataatta
+      481 cagctcttct tcttttactt tcattgccag ttttagctgg agctattact atattattaa
+      541 ctgatcgaaa tttaaatact tcattttttg atccagcagg aggaggagat cctattttat
+      601 atcaacattt attt
+//
+LOCUS       OQ831896                 617 bp    DNA     linear   INV 05-JUL-2023
+DEFINITION  Eumerus sp. voucher CEUA_S92 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OQ831896
+VERSION     OQ831896.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 617)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van
+            Eck,A.P.W., Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Are Appearances Deceiving? Morpho-Genetic Complexity of the Eumerus
+            tricolor Group (Diptera: Syrphidae) in Europe, with a Focus on the
+            Iberian Peninsula
+  JOURNAL   Insects 14 (6), 541 (2023)
+   PUBMED   37367358
+REFERENCE   2  (bases 1 to 617)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S., van Eck,A.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-APR-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..617
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S92"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="2021"
+     gene            <1..>617
+                     /gene="COX1"
+     CDS             <1..>617
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WGF20402.1"
+                     /translation="MSLSILIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMI
+                     GGFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLAA
+                     NIAHSGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITAL
+                     LLLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 gaatatcatt aagaatttta attcgaattg aattaggtca tccaggatct tttattggag
+       61 atgatcaaat ttataatgta attgttacag ctcatgcttt tgtaataatt ttttttatag
+      121 ttatacctat aataattgga ggatttggaa attgattagt tccattaata ctaggagctc
+      181 ctgatatagc atttcctcga ataaataata taagtttctg acttcttcct ccttcattaa
+      241 cattattgtt aataagtaga atagttgaaa atggagctgg aacaggatga acagtttacc
+      301 ctcctcttgc agcaaatatt gctcatagag gagcatctgt tgatttggct attttttctc
+      361 ttcatttagc aggaatttca tcaattttag gagctgtaaa ttttattact actgtaatta
+      421 atatacgatc aactggaatt acatatgatc gtataccatt atttgtttga tcagttgtaa
+      481 ttacagctct tcttctttta ctttcattgc cagttttagc tggagctatt actatattat
+      541 taactgatcg aaatttaaat acttcatttt ttgacccagc aggaggagga gatcctattt
+      601 tatatcaaca tttattt
+//
+LOCUS       OR731011                 602 bp    DNA     linear   INV 01-NOV-2024
+DEFINITION  Eumerus sp. voucher CEUA_S44 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OR731011
+VERSION     OR731011.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 602)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Hauser,M., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..602
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S44"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain: Valencia"
+                     /collection_date="03-Jun-2020"
+     gene            <1..>602
+                     /gene="COX1"
+     CDS             <1..>602
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WOL30650.1"
+                     /translation="SLSIIIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIG
+                     GFGNWLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLSTN
+                     IAHMGASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITALL
+                     LLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILY"
+ORIGIN
+        1 catcattaag aattattatt cgaattgaat taggacatcc tggatcattt attggtgatg
+       61 atcaaattta taatgtaatt gtaacagcac atgcttttgt aataattttc ttcatggtta
+      121 tacctataat aattggagga ttcggaaatt gattagttcc attaatatta ggggcccctg
+      181 atatagcttt ccctcgtata aataatataa gtttttgact attaccacca tcattaacat
+      241 tattattaat aagtagtata gtagaaaatg gagctggaac aggatgaact gtttatcctc
+      301 ctttatctac aaatattgcc catataggag cttctgtaga tttagcaatt ttttctctac
+      361 atttagcagg aatttcatca attttaggag ctgtaaattt cattacaact gtaattaata
+      421 tacgctctac aggaattaca tatgatcgaa tacctttatt tgtttgatct gttgtaatta
+      481 cagcattatt acttttatta tcacttcctg tactagcagg agctattact atattattaa
+      541 ctgaccgaaa tttaaatact tcctttttcg accctgccgg aggaggagac ccaattttat
+      601 at
+//
+LOCUS       OR731019                 602 bp    DNA     linear   INV 01-NOV-2024
+DEFINITION  Eumerus sp. voucher CEUA_S96 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OR731019
+VERSION     OR731019.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 602)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Hauser,M., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..602
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S96"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Italy: Sardinia"
+                     /collection_date="27-Jun-2017"
+     gene            <1..>602
+                     /gene="COX1"
+     CDS             <1..>602
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WOL30658.1"
+                     /translation="SLSIIIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIG
+                     GFGNWLVPLMLGAXXXXFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLSTN
+                     IAHMGASVDLAIFSLHLAGISXXXXAVNFITTVINMRSTGITYDRMPLFVWSVVITALL
+                     LLLSLPVLAGAITMLLTDRNLNTSFFDPAGGGDPILY"
+ORIGIN
+        1 catcattaag aattattatt cgaattgaat taggacatcc tggttcattt attggagatg
+       61 atcaaattta taatgtaatt gtaacagcac atgcttttgt aataattttt ttcatagtta
+      121 tacctataat aattggagga tttggaaatt gattagttcc attaatatta ggagctnnnn
+      181 nnnnnnnttt tcctcgtata aataatataa gtttttgatt actacctcca tcattaacat
+      241 tactattaat aagtagtata gtagaaaatg gagctggaac aggatgaact gtttatcctc
+      301 ctttatctac aaatattgct catataggag cttctgtaga tttagcaatt ttttctttac
+      361 atttagcagg aatttcannn nnnnnnnnag ctgtaaattt tattacaact gtaattaata
+      421 tacgttctac aggaattaca tatgatcgaa tacctttatt tgtttgatct gttgtaatta
+      481 cagcattatt acttttgtta tcacttcctg tactagcagg agctattact atattattaa
+      541 ctgatcgaaa tttaaatact tctttttttg atcctgctgg aggaggagat ccaattttat
+      601 at
+//
+LOCUS       OR731037                 583 bp    DNA     linear   INV 01-NOV-2024
+DEFINITION  Eumerus sp. voucher CEUA_S229 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OR731037
+VERSION     OR731037.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 583)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Hauser,M., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2023) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..583
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S229"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Tunisia: Tamerza"
+                     /collection_date="23-Mar-2001"
+     gene            <1..>583
+                     /gene="COX1"
+     CDS             <1..>583
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="WOL30676.1"
+                     /translation="SLSIIIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIG
+                     GFGNWLVPLMLGAXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXNGAGTGWTVYPPLSTN
+                     IAHMGASVDXAIFSLHLAGISXXXXXXXXXXXXXXXXXXXXTYDRMPLFVWSVVITALL
+                     LLLSLPVLAGAITXLLTDXNLNTSFFDPAGG"
+ORIGIN
+        1 catcattaag aatcattatt cgaattgaat taggacaccc tggatcattt attggtgatg
+       61 atcaaattta taatgtaatt gtaactgcac atgcttttgt aataattttt tttatagtta
+      121 tacctataat aattggagga tttggaaatt gattagttcc attaatactg ggagctnnnn
+      181 nnnnnnnnnn nnnnnnnnnn nnnnnnnnnn nnnnnnnnnn nnnnnnnnnn nnnnnnnnnn
+      241 nnnnnnnnnn nnnnnnnnnn nnnnaaaatg gagctggaac aggatgaact gtttatcctc
+      301 ctttatctac aaatattgct catataggag cttctgttga ttwagcaatt ttctctttac
+      361 atttagcagg aatttcannn nnnnnnnnnn nnnnnnnnnn nnnnnnnnnn nnnnnnnnnn
+      421 nnnnnnnnnn nnnnnnnaca tatgatcgaa tacctttatt tgtttgatct gtagtaatta
+      481 cagcattatt acttttatta tcacttcctg tattagcagg agctattact akattattaa
+      541 ctgatcraaa tttaaatact tctttttttg atcctgctgg agg
+//
+LOCUS       PQ252822                 602 bp    DNA     linear   INV 01-SEP-2025
+DEFINITION  Eumerus sp. voucher CEUA_S53 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   PQ252822
+VERSION     PQ252822.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 602)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Diversity and systematics of the Ibero-Balearic Eumerus Meigen, 1822
+            (Diptera: Syrphidae): providing tools for species identification
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 602)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-AUG-2024) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..602
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S53"
+                     /db_xref="taxon:3041290"
+                     /sex="female"
+                     /geo_loc_name="Spain"
+                     /collection_date="May-2021"
+     gene            <1..>602
+                     /gene="COX1"
+     CDS             <1..>602
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="XFC54635.1"
+                     /translation="LIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIGGFGN
+                     WLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLSSNIAHM
+                     GASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITALLLLLS
+                     LPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 tccttattcg aattgaatta ggtcacccag gttcatttat tggtgatgat caaatttata
+       61 atgtaattgt aacagcacat gcttttgtaa taattttttt tatagtaata ccaataataa
+      121 ttggtggttt tggaaattga ttagttcctt taatattagg agcccctgat atagcttttc
+      181 cacgaataaa taatataagt ttttgattat tacctccatc acttacatta ttattaataa
+      241 gtagtatagt agaaaatgga gctggaacag gatgaactgt ttatcctcct ttatcttcaa
+      301 atattgcaca tataggagcc tctgtagatt tagcaatttt ttctcttcat ttagcaggaa
+      361 tttcttcaat tttaggagct gtaaatttta ttacaacagt aattaatata cgatctacag
+      421 gaattacata tgatcgtata cctttatttg tttgatctgt agtaattaca gcattattac
+      481 ttcttttatc tttaccagta ttagcaggag caattactat attattaact gatcgaaatt
+      541 taaatacttc cttttttgat ccagctggtg gaggagatcc aattctatat caacatttat
+      601 tt
+//
+LOCUS       PQ252831                 599 bp    DNA     linear   INV 01-SEP-2025
+DEFINITION  Eumerus sp. voucher CEUA_S163 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   PQ252831
+VERSION     PQ252831.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 599)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Diversity and systematics of the Ibero-Balearic Eumerus Meigen, 1822
+            (Diptera: Syrphidae): providing tools for species identification
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 599)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-AUG-2024) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..599
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S163"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="Oct-2021"
+     gene            <1..>599
+                     /gene="COX1"
+     CDS             <1..>599
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="XFC54644.1"
+                     /translation="IRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIGGFGNW
+                     LVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLSSNIAHMG
+                     ASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITALLLLLSL
+                     PVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 ttattcgaat tgaattaggt cacccaggtt catttattgg tgatgatcaa atttataatg
+       61 taattgtaac agcacatgct tttgtaataa ttttttttat agtaatacca ataataattg
+      121 gtggttttgg aaattgatta gttcctttaa tattaggagc ccctgatata gcttttccac
+      181 gaataaataa tataagtttt tgattattac ctccatcact tacattatta ttaataagta
+      241 gtatagtaga aaatggagct ggaacaggat gaactgttta tcctccttta tcttcaaata
+      301 ttgcacatat aggagcctct gtagatttag caattttttc tcttcattta gcaggaattt
+      361 cttcaatttt aggagctgta aattttatta caacagtaat taatatacga tctacaggaa
+      421 ttacatatga tcgtatacct ttatttgttt gatctgtagt aattacagca ttattacttc
+      481 ttttatcttt accagtatta gcaggagcaa ttactatatt attaactgat cgaaatttaa
+      541 atacttcctt ttttgatcca gctggtggag gagatccaat tctatatcaa catttattt
+//
+LOCUS       PQ252832                 590 bp    DNA     linear   INV 01-SEP-2025
+DEFINITION  Eumerus etnensis voucher CEUA_S235 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PQ252832
+VERSION     PQ252832.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus etnensis
+  ORGANISM  Eumerus etnensis
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 590)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Diversity and systematics of the Ibero-Balearic Eumerus Meigen, 1822
+            (Diptera: Syrphidae): providing tools for species identification
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 590)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-AUG-2024) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..590
+                     /organism="Eumerus etnensis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S235"
+                     /db_xref="taxon:273390"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="Jun-2017"
+     gene            <1..>590
+                     /gene="COX1"
+     CDS             <1..>590
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="XFC54645.1"
+                     /translation="LIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIGGFGN
+                     WLVPLMLGAXXXXFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLSSNIAHM
+                     GASVDLAIFSLHLAGISXXXXAVNFITTVINMRSTGITYDRMPLFVWSVVITALLLLLS
+                     LPVLAGAITMLLTDRNLNTSFFDPAGGGDPILY"
+ORIGIN
+        1 ttcttattcg aattgaatta ggacatcctg gctcatttat tggagatgat caaatttata
+       61 atgttattgt aacagcacat gcttttgtaa taattttctt catagtaata cctataataa
+      121 ttggaggatt tggtaattga ttagtaccac ttatattagg agcannnnnn nnnnnttttc
+      181 cacgaataaa taatataagt ttttgattat tacctccatc attaacatta ttattaataa
+      241 gtagtatagt agaaaatgga gctggaacag gatgaactgt ttatcctcct ctttcttcta
+      301 atattgcaca tataggagcc tcagtagatc tagcaatttt ctctttacat ttagctggta
+      361 tttcannnnn nnnnnnggct gtaaatttta ttactacagt aattaatata cgttccacag
+      421 gaattacata tgatcgtata cctttatttg tatgatctgt agtaattaca gccttattac
+      481 ttttattatc attaccagtt ttagcaggag ctattactat acttttaact gatcgaaatt
+      541 taaatacttc attttttgat cctgcaggag gtggtgatcc tattttatat
+//
+LOCUS       PQ252834                 602 bp    DNA     linear   INV 01-SEP-2025
+DEFINITION  Eumerus sp. voucher CEUA_S320 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   PQ252834
+VERSION     PQ252834.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 602)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Diversity and systematics of the Ibero-Balearic Eumerus Meigen, 1822
+            (Diptera: Syrphidae): providing tools for species identification
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 602)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-AUG-2024) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..602
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S320"
+                     /db_xref="taxon:3041290"
+                     /sex="male"
+                     /geo_loc_name="Spain"
+                     /collection_date="Jul-2021"
+     gene            <1..>602
+                     /gene="COX1"
+     CDS             <1..>602
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="XFC54647.1"
+                     /translation="LIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIGGFGN
+                     WLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLSTNIAHM
+                     GASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSVVITALLLLLS
+                     LPVLAGAITMLLTDRNLNTSFFDPAGGGDPILYQHLF"
+ORIGIN
+        1 ttttaattcg aattgaatta ggtcacccag gatcatttat tggtgacgat caaatttata
+       61 acgtaattgt tacagcacat gcattcgtaa taattttttt tatagtaata ccaataataa
+      121 ttggaggatt cggtaattga ttagtacctt taatattagg agcccctgat atagcatttc
+      181 cacgaataaa taatataagt ttctgattat taccaccttc attaacatta ctattaataa
+      241 gtagtatagt agaaaatgga gccggaacag gatgaactgt ttaccctcct ctatctacta
+      301 atattgctca tataggagct tctgttgatt tagcaatttt ttctttacac ttagctggga
+      361 tttcttcaat tttaggagcc gtaaatttta ttacaacagt aattaatata cgatcaacag
+      421 gtattactta tgatcgtata cctttatttg tatgatcagt tgtaattact gctttattac
+      481 ttttactttc attaccagta ttagcaggag caattactat attattaact gatcgaaatt
+      541 taaatacatc attttttgat cctgcaggag ggggagaccc aattttatat caacacctat
+      601 tc
+//
+LOCUS       PQ252835                 510 bp    DNA     linear   INV 01-SEP-2025
+DEFINITION  Eumerus sp. voucher CEUA_S321 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   PQ252835
+VERSION     PQ252835.1
+KEYWORDS    .
+SOURCE      mitochondrion Eumerus sp
+  ORGANISM  Eumerus sp.
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Endopterygota; Aparaglossata; Panorpida; Diptera; Brachycera;
+            Muscomorpha; Syrphoidea; Syrphidae; Eristalinae; Merodontini;
+            Eumerus.
+REFERENCE   1  (bases 1 to 510)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Diversity and systematics of the Ibero-Balearic Eumerus Meigen, 1822
+            (Diptera: Syrphidae): providing tools for species identification
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 510)
+  AUTHORS   Aguado-Aranda,P., Ricarte,A., Nedeljkovic,Z., Kelso,S.,
+            Skevington,J.H. and Marcos-Garcia,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-AUG-2024) Research Institute CIBIO (Centro
+            Iberoamericano de la Biodiversidad), University of Alicante, Ctra.
+            San Vicente del Raspeig s/n, San Vicente del Raspeig, Alicante
+            03690, Spain
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..510
+                     /organism="Eumerus sp."
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="CEUA_S321"
+                     /db_xref="taxon:3041290"
+                     /sex="female"
+                     /geo_loc_name="Spain"
+                     /collection_date="Jul-2021"
+     gene            <1..>510
+                     /gene="COX1"
+     CDS             <1..>510
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="XFC54648.1"
+                     /translation="LIRIELGHPGSFIGDDQIYNVIVTAHAFVMIFFMVMPMMIGGFGN
+                     WLVPLMLGAPDMAFPRMNNMSFWLLPPSLTLLLMSSMVENGAGTGWTVYPPLSTNIAHM
+                     GASVDLAIFSLHLAGISSILGAVNFITTVINMRSTGITYDRMPLFVWSXVITALLLLLS
+                     LPVLAG"
+ORIGIN
+        1 ttttaattcg aattgaatta ggtcacccag gatcatttat tggtgacgat caaatttata
+       61 acgtaattgt tacagcacat gcattcgtaa taattttttt tatagtaata ccaataataa
+      121 ttggaggatt cggtaattga ttagtacctt taatattagg agcccctgat atagcatttc
+      181 cacgaataaa taatataagt ttctgattat taccaccttc attaacatta ctattaataa
+      241 gtagtatagt agaaaatggg gccggaacag gatgaactgt ttaccctcct ctatctacta
+      301 atattgctca tataggagct tctgttgatt tagcaatttt ttctttacac ttagctggaa
+      361 tttcttcaat tttaggggcc gtaaatttta ttacaacagt aattaatata cgatcaacag
+      421 gtattactta tgatcgtata cctttatttg tatgatcart tgtaattact gctttattac
+      481 ttttactttc attaccagta ttagcaggag
+//
